@@ -1,0 +1,51 @@
+# ---- 内核模块编译产物（code/kernel/）----
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+*.cmd
+.*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+
+# ---- 用户态编译产物（顶层 make 输出到 build/）----
+build/
+*.a
+bd_selftest
+*.out
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.swp
+*~
+.cache/
+
+# ---- 系统垃圾 ----
+.DS_Store
+Thumbs.db
+
+# ---- 不要提交的本地配置 ----
+*.local
+
+# ---- Keil MDK 编译产物 / 本地界面状态 ----
+*.crf
+*.d
+*.axf
+*.hex
+*.elf
+*.map
+*.dep
+*.lnp
+*.iex
+*.bak
+*.htm
+*.lib
+*.uvguix.*
+*.uvoptx
+
+# ---- 运行时数据（应用启动时自动建库）----
+*.db
